@@ -6,7 +6,7 @@ sidebar_label: Add Research
 
 ## What is a research?
 
-The research module is made to document ongoing process. It's a journal of development that documents the learnings and mistakes along the way. It's messy, rough and unfiltered. Unlike how-to's where only the final result is shared.
+The research module is made to document ongoing process. It's a journal of development that documents the learnings and mistakes along the way. It's messy, rough and unfiltered. Unlike how-to's where only the final result is shared..
 
 ## How to start
 
